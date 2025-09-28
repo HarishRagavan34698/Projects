@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.61048141.css",
+    "main.js": "/static/js/main.3c6f6744.js",
+    "static/media/man-438081_960_720.svg": "/static/media/man-438081_960_720.60510e2bd4557b652dcd832fa2ee2738.svg",
+    "static/media/avthar.svg": "/static/media/avthar.25df3162e738b9a6d6b560a397d92324.svg",
+    "static/media/note.svg": "/static/media/note.ad54832900e9c7cf8d907c949937fc29.svg",
+    "static/media/save.svg": "/static/media/save.0f23e7973ccfff72af5e8ec4b111e4f6.svg",
+    "static/media/key.svg": "/static/media/key.ca3fb7dba2e2ea8c3f704667f052ffe8.svg",
+    "static/media/Viewpolicies.svg": "/static/media/Viewpolicies.32c302248d843695bef295894f1e9d0d.svg",
+    "static/media/edit.svg": "/static/media/edit.8502ade8055561f9556df95279da3d06.svg",
+    "static/media/pdf-icon.svg": "/static/media/pdf-icon.8850e3a870bc609b824b65b3c50f621d.svg",
+    "static/media/square.svg": "/static/media/square.bb33f869e582b7e54ddb94ca1d1a1cf7.svg",
+    "static/media/add_circle.svg": "/static/media/add_circle.0fdab67b9cf406e407f8ef1d05e35034.svg",
+    "static/media/access_alarms.svg": "/static/media/access_alarms.2ef3ab5db514a3c87cd253fbbef9027f.svg",
+    "static/media/Required_info.svg": "/static/media/Required_info.3c9f0cdf35d0e4a8f376bf0c174ab197.svg",
+    "static/media/upload-cloud.svg": "/static/media/upload-cloud.743ea261e8717c6b46e177f2f5a95565.svg",
+    "static/media/calendar.svg": "/static/media/calendar.70315859082850e015f969dd08ce2dc0.svg",
+    "static/media/download.svg": "/static/media/download.7cec44b13c1c3d3f70fe474f4d3d6b9b.svg",
+    "static/media/nesticon.svg": "/static/media/nesticon.4964140421068ddab7f633776ac9e194.svg",
+    "static/media/delete.svg": "/static/media/delete.a925bd53e8176a8f63c2e1d053ac197e.svg",
+    "static/media/closeIcon.svg": "/static/media/closeIcon.391a4960d74124bbb50891d78f7023d8.svg",
+    "index.html": "/index.html",
+    "static/media/refresh_sync_icon.svg": "/static/media/refresh_sync_icon.8757f6a2e0c1b74c52e7dd4e8350729f.svg",
+    "static/media/arrow_forward.svg": "/static/media/arrow_forward.6fdb96c5c4d4d859d32a3a63f83448fe.svg",
+    "main.61048141.css.map": "/static/css/main.61048141.css.map",
+    "main.3c6f6744.js.map": "/static/js/main.3c6f6744.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.61048141.css",
+    "static/js/main.3c6f6744.js"
+  ]
+}
